@@ -1,4 +1,4 @@
-# Hi, I'm K-Prameet! 👋
+# Hi, I'm Prameet! 👋
 
 ### Data Engineer | Data Analytics
 
