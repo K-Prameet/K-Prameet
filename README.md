@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm K-Prameet! 👋
 
-<!--
-**K-Prameet/K-Prameet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Engineer | Data Analytics
 
-Here are some ideas to get you started:
+I'm a data professional with 4+ years of experience working with data analytics, reporting, data validation and business datasets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently strengthening my Data Engineering capabilities by building practical, end-to-end data solutions.
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python, SQL
+- **Cloud:** AWS
+- **Data Engineering:** ETL/ELT, Data Pipelines, Data Warehousing
+- **Data Platforms:** Snowflake, dbt
+- **Analytics & BI:** Power BI, Excel
+- **Tools:** Git, GitHub
+
+### 🚀 Featured Projects
+
+Projects will be added as I build and document practical solutions.
+
+| Project | Focus | Status |
+|---|---|---|
+| Healthcare Data Engineering Platform | Python, SQL, AWS | In Progress |
+| Pharmaceutical Sales Analytics | SQL, Power BI | Planned |
+
+### 🎯 Current Learning Goals
+
+- Building scalable data pipelines
+- Advanced SQL and Python
+- AWS Data Engineering
+- Data Warehousing and Data Modelling
+- Workflow orchestration and automation
+
+### 🤝 Connect With Me
+
+- GitHub: https://github.com/K-Prameet
+
+Always learning, building and improving!
